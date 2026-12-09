@@ -1,0 +1,61 @@
+/* Lintora – admin report. */
+.lintora-title { display: flex; align-items: center; gap: 10px; }
+.lintora-logo {
+	display: inline-block;
+	width: 28px;
+	height: 28px;
+	border-radius: 7px;
+	background:
+		linear-gradient(#fff, #fff) 6px 7px / 16px 3px no-repeat,
+		linear-gradient(#fff, #fff) 6px 13px / 11px 3px no-repeat,
+		linear-gradient(#fff, #fff) 6px 19px / 14px 3px no-repeat,
+		#3730a3;
+}
+.lintora-intro { max-width: 760px; font-size: 14px; }
+.lintora-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0; }
+.lintora-progress { color: #3c434a; font-weight: 600; }
+.lintora-summary { display: flex; flex-wrap: wrap; gap: 12px; margin: 10px 0 16px; }
+.lintora-card { min-width: 130px; padding: 12px 16px; border: 1px solid #dcdcde; border-left: 4px solid #3730a3; border-radius: 6px; background: #fff; }
+.lintora-card.is-error { border-left-color: #d63638; }
+.lintora-card.is-warning { border-left-color: #b45309; }
+.lintora-card.is-notice { border-left-color: #6366f1; }
+.lintora-card.is-ok { border-left-color: #00a32a; }
+.lintora-card-num { display: block; font-size: 22px; font-weight: 700; line-height: 1.2; }
+.lintora-card-label { color: #50575e; }
+.lintora-top { max-width: 900px; }
+.lintora-top h2 { margin: 10px 0 6px; font-size: 15px; }
+.lintora-top-list { margin: 0 0 14px 20px; }
+.lintora-top-list li { margin: 4px 0; }
+.lintora-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.lintora-table td, .lintora-table th { vertical-align: top; }
+.lintora-num { font-weight: 600; }
+.lintora-num.is-error { color: #b32d2e; }
+.lintora-num.is-warning { color: #8a4b08; }
+.lintora-url a { color: #50575e; font-size: 12px; text-decoration: none; }
+.lintora-status { color: #50575e; }
+.lintora-stale { color: #8a4b08; font-size: 12px; }
+.lintora-actions-cell { white-space: nowrap; text-align: right; }
+.lintora-details td { background: #f6f7f7; }
+.lintora-issues { margin: 4px 0; }
+.lintora-issue { margin: 0 0 8px; padding: 8px 10px; border: 1px solid #dcdcde; border-radius: 6px; background: #fff; }
+.lintora-issue-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.lintora-issue-detail { margin-top: 4px; color: #3c434a; word-break: break-word; }
+.lintora-fix { margin-left: auto; font-weight: 600; }
+.lintora-help summary { cursor: pointer; color: #2271b1; margin-top: 4px; }
+.lintora-help p { max-width: 900px; }
+.lintora-snippet { display: block; padding: 6px; white-space: pre-wrap; word-break: break-all; font-size: 12px; }
+.lintora-sev { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+.lintora-sev-error { background: #fcdcdc; color: #8a1f1f; }
+.lintora-sev-warning { background: #fcefc7; color: #7a3e05; }
+.lintora-sev-notice { background: #e0e7ff; color: #3730a3; }
+.lintora-muted { color: #50575e; }
+.lintora-error { color: #b32d2e; }
+.lintora-ok { color: #00702a; }
+.lintora-disclaimer { margin-top: 16px; max-width: 820px; }
+.lintora-checks-table td { vertical-align: top; }
+.column-lintora { width: 9em; }
+.lintora-col-error { color: #b32d2e; font-weight: 600; }
+.lintora-col-warning { color: #8a4b08; }
+.lintora-col-notice, .lintora-col-none { color: #50575e; }
+.lintora-col-ok { color: #00702a; }
+.lintora-wrap [hidden] { display: none !important; }

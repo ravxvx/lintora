@@ -1,0 +1,858 @@
+# Copyright (C) 2026 SmartSite.ie
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-09T17:48:36+00:00\n"
+"Project-Id-Version: Lintora – SEO & Accessibility Audit for Elementor 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lintora\n"
+"X-Domain: lintora\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: lintora.php:3
+msgid "Lintora – SEO & Accessibility Audit for Elementor"
+msgstr ""
+
+#. Description of the plugin
+#: lintora.php:4
+msgid "Finds SEO and accessibility problems in pages built with Elementor: heading structure, missing ALT text, links and buttons without a name, form labels, autoplay and more. Check a page live inside the Elementor editor and jump to the widget that needs fixing, or audit every Elementor page in one report."
+msgstr ""
+
+#. Author of the plugin
+#: lintora.php:6
+msgid "SmartSite.ie"
+msgstr ""
+
+#. Author URI of the plugin
+#: lintora.php:7
+msgid "https://smartsite.ie/"
+msgstr ""
+
+#: includes/class-lintora-admin.php:75
+#: includes/class-lintora-admin.php:164
+msgid "Lintora – SEO & Accessibility Audit"
+msgstr ""
+
+#: includes/class-lintora-admin.php:76
+msgid "SEO & A11y Audit"
+msgstr ""
+
+#: includes/class-lintora-admin.php:90
+#: includes/class-lintora-admin.php:352
+#: assets/js/editor.js:281
+#: assets/js/report.js:385
+msgid "Audit"
+msgstr ""
+
+#: includes/class-lintora-admin.php:166
+msgid "Lintora sections"
+msgstr ""
+
+#: includes/class-lintora-admin.php:167
+#: assets/js/editor.js:312
+msgid "Site report"
+msgstr ""
+
+#: includes/class-lintora-admin.php:169
+msgid "Settings"
+msgstr ""
+
+#: includes/class-lintora-admin.php:171
+msgid "What is checked"
+msgstr ""
+
+#: includes/class-lintora-admin.php:176
+msgid "Lintora needs Elementor. Activate Elementor to audit your pages."
+msgstr ""
+
+#: includes/class-lintora-admin.php:196
+msgid "Checks every page, post and template built with Elementor for common SEO and accessibility problems. Click an issue to open the page in Elementor with the widget selected."
+msgstr ""
+
+#: includes/class-lintora-admin.php:199
+msgid "Audit all pages"
+msgstr ""
+
+#: includes/class-lintora-admin.php:200
+msgid "Stop"
+msgstr ""
+
+#: includes/class-lintora-admin.php:201
+msgid "Export CSV"
+msgstr ""
+
+#: includes/class-lintora-admin.php:210
+msgid "Search pages"
+msgstr ""
+
+#: includes/class-lintora-admin.php:211
+msgid "Search pages…"
+msgstr ""
+
+#: includes/class-lintora-admin.php:212
+msgid "Filter by issue"
+msgstr ""
+
+#: includes/class-lintora-admin.php:213
+msgid "All issues"
+msgstr ""
+
+#: includes/class-lintora-admin.php:214
+msgid "Filter by category"
+msgstr ""
+
+#: includes/class-lintora-admin.php:216
+msgid "SEO and accessibility"
+msgstr ""
+
+#: includes/class-lintora-admin.php:217
+#: includes/class-lintora-admin.php:302
+#: assets/js/editor.js:289
+msgid "Accessibility"
+msgstr ""
+
+#: includes/class-lintora-admin.php:218
+#: includes/class-lintora-admin.php:303
+#: assets/js/editor.js:289
+msgid "SEO"
+msgstr ""
+
+#: includes/class-lintora-admin.php:225
+msgid "Page"
+msgstr ""
+
+#: includes/class-lintora-admin.php:226
+msgid "Type"
+msgstr ""
+
+#: includes/class-lintora-admin.php:227
+#: assets/js/report.js:208
+msgid "Errors"
+msgstr ""
+
+#: includes/class-lintora-admin.php:228
+#: assets/js/report.js:209
+msgid "Warnings"
+msgstr ""
+
+#: includes/class-lintora-admin.php:229
+#: assets/js/report.js:210
+msgid "Notices"
+msgstr ""
+
+#: includes/class-lintora-admin.php:230
+msgid "Last audit"
+msgstr ""
+
+#: includes/class-lintora-admin.php:231
+msgid "Actions"
+msgstr ""
+
+#: includes/class-lintora-admin.php:234
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-lintora-admin.php:237
+msgid "Automated checks find many common problems but not all of them. Colour contrast, keyboard use, focus order and the meaning of your content still need a manual check. Lintora does not calculate a compliance score."
+msgstr ""
+
+#: includes/class-lintora-admin.php:251
+msgid "Elementor editor"
+msgstr ""
+
+#: includes/class-lintora-admin.php:252
+msgid "Show the Lintora audit button in the Elementor editor"
+msgstr ""
+
+#: includes/class-lintora-admin.php:255
+msgid "Published page check"
+msgstr ""
+
+#: includes/class-lintora-admin.php:257
+msgid "Also load published pages as a visitor to check the title, meta description, language, H1 count, noindex and zoom"
+msgstr ""
+
+#: includes/class-lintora-admin.php:258
+msgid "Uses a request from your server to your own site (loopback). Nothing is sent to other servers."
+msgstr ""
+
+#: includes/class-lintora-admin.php:262
+msgid "Pages list"
+msgstr ""
+
+#: includes/class-lintora-admin.php:263
+msgid "Show an \"Audit\" column in the Pages and Posts lists"
+msgstr ""
+
+#: includes/class-lintora-admin.php:266
+msgid "Little text threshold"
+msgstr ""
+
+#: includes/class-lintora-admin.php:268
+msgid "words"
+msgstr ""
+
+#: includes/class-lintora-admin.php:269
+msgid "Pages with fewer words in the Elementor content get a notice. 0 turns this hint off."
+msgstr ""
+
+#: includes/class-lintora-admin.php:273
+msgid "Extra vague link texts"
+msgstr ""
+
+#: includes/class-lintora-admin.php:276
+msgid "One per line. Added to the built-in list (\"read more\", \"click here\", \"więcej\", \"mehr\"…)."
+msgstr ""
+
+#: includes/class-lintora-admin.php:283
+msgid "Saved results"
+msgstr ""
+
+#: includes/class-lintora-admin.php:284
+msgid "Delete all saved audit results"
+msgstr ""
+
+#: includes/class-lintora-admin.php:287
+msgid "Deleted."
+msgstr ""
+
+#: includes/class-lintora-admin.php:287
+msgid "Could not delete."
+msgstr ""
+
+#: includes/class-lintora-admin.php:299
+#: assets/js/editor.js:106
+#: assets/js/report.js:72
+msgid "Error"
+msgstr ""
+
+#: includes/class-lintora-admin.php:300
+#: assets/js/editor.js:106
+#: assets/js/report.js:72
+msgid "Warning"
+msgstr ""
+
+#: includes/class-lintora-admin.php:301
+#: assets/js/editor.js:106
+#: assets/js/report.js:72
+msgid "Notice"
+msgstr ""
+
+#: includes/class-lintora-admin.php:304
+msgid "SEO + accessibility"
+msgstr ""
+
+#: includes/class-lintora-admin.php:307
+msgid "Checks whose code starts with \"p_\" run only on published pages loaded as a visitor; the others run on the Elementor content, both in the editor and in the site report."
+msgstr ""
+
+#: includes/class-lintora-admin.php:310
+msgid "Check"
+msgstr ""
+
+#: includes/class-lintora-admin.php:311
+msgid "Severity"
+msgstr ""
+
+#: includes/class-lintora-admin.php:312
+msgid "Category"
+msgstr ""
+
+#: includes/class-lintora-admin.php:313
+msgid "WCAG"
+msgstr ""
+
+#: includes/class-lintora-admin.php:314
+#: assets/js/editor.js:369
+#: assets/js/report.js:310
+msgid "How to fix"
+msgstr ""
+
+#: includes/class-lintora-admin.php:368
+#: assets/js/report.js:371
+msgid "Not audited"
+msgstr ""
+
+#: includes/class-lintora-admin.php:373
+msgid "No issues found"
+msgstr ""
+
+#. translators: %d: number of errors.
+#: includes/class-lintora-admin.php:379
+#: assets/js/editor.js:397
+#, js-format,php-format
+msgid "%d error"
+msgid_plural "%d errors"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of warnings.
+#: includes/class-lintora-admin.php:383
+#: assets/js/editor.js:398
+#, js-format,php-format
+msgid "%d warning"
+msgid_plural "%d warnings"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of notices.
+#: includes/class-lintora-admin.php:387
+#: assets/js/editor.js:399
+#, js-format,php-format
+msgid "%d notice"
+msgid_plural "%d notices"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-lintora-admin.php:403
+#: includes/class-lintora-ajax.php:36
+#: includes/class-lintora-ajax.php:143
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-lintora-ajax.php:50
+msgid "You cannot edit this page."
+msgstr ""
+
+#: includes/class-lintora-ajax.php:69
+msgid "(no title)"
+msgstr ""
+
+#: includes/class-lintora-ajax.php:131
+msgid "Invalid result."
+msgstr ""
+
+#: includes/class-lintora-checks.php:45
+msgid "Image without ALT attribute"
+msgstr ""
+
+#: includes/class-lintora-checks.php:46
+msgid "Screen readers cannot describe this image and search engines lose its context. In the Image widget, set \"Alternative Text\" in the Media Library or the widget settings. Decorative images should use an empty ALT (alt=\"\")."
+msgstr ""
+
+#: includes/class-lintora-checks.php:52
+msgid "ALT text looks like a file name"
+msgstr ""
+
+#: includes/class-lintora-checks.php:53
+msgid "ALT text such as \"IMG_1234.jpg\" says nothing to visitors or search engines. Describe what the image shows or why it is there."
+msgstr ""
+
+#: includes/class-lintora-checks.php:59
+msgid "Link without an accessible name"
+msgstr ""
+
+#: includes/class-lintora-checks.php:60
+msgid "The link has no text, no ALT on its image and no aria-label, so screen readers announce only \"link\". Common with icon links, social icons and linked images. Add link text, an ALT to the linked image or an aria-label under Advanced → Attributes."
+msgstr ""
+
+#: includes/class-lintora-checks.php:66
+msgid "Button without an accessible name"
+msgstr ""
+
+#: includes/class-lintora-checks.php:67
+msgid "Icon-only buttons (menu toggles, close buttons, slider arrows) need a label for screen readers. Add visible text or an aria-label."
+msgstr ""
+
+#: includes/class-lintora-checks.php:73
+msgid "Vague link text"
+msgstr ""
+
+#: includes/class-lintora-checks.php:74
+msgid "Link text like \"Read more\" or \"Click here\" does not say where the link goes. Screen reader users often browse a list of links, and search engines use link text to understand the target page. Use descriptive text, e.g. \"Read more about our pricing\"."
+msgstr ""
+
+#: includes/class-lintora-checks.php:80
+msgid "Link with no real destination"
+msgstr ""
+
+#: includes/class-lintora-checks.php:81
+msgid "The link points to \"#\", \"javascript:\" or has no address. If it opens a popup or runs an action it should be a button; otherwise set the correct URL. Search engines cannot follow it either."
+msgstr ""
+
+#: includes/class-lintora-checks.php:87
+msgid "Opens in a new tab without warning"
+msgstr ""
+
+#: includes/class-lintora-checks.php:88
+msgid "Opening a new tab unexpectedly disorients keyboard and screen reader users. Either open the link in the same tab or mention it, e.g. \"(opens in a new tab)\" in the text or aria-label."
+msgstr ""
+
+#: includes/class-lintora-checks.php:94
+msgid "Empty heading"
+msgstr ""
+
+#: includes/class-lintora-checks.php:95
+msgid "A heading tag with no text is announced as an empty heading and adds noise to the page outline. Delete it or add the text; use spacing settings instead of empty headings for layout."
+msgstr ""
+
+#: includes/class-lintora-checks.php:101
+msgid "Skipped heading level"
+msgstr ""
+
+#: includes/class-lintora-checks.php:102
+msgid "Headings jump more than one level (for example H2 straight to H4). Headings should form an outline; pick the HTML tag by structure in the widget's \"HTML Tag\" setting and change the look with Typography instead."
+msgstr ""
+
+#: includes/class-lintora-checks.php:108
+msgid "More than one H1 in the content"
+msgstr ""
+
+#: includes/class-lintora-checks.php:109
+msgid "Use a single H1 for the main topic of the page and H2–H6 for sections. Change the extra headings in their \"HTML Tag\" setting."
+msgstr ""
+
+#: includes/class-lintora-checks.php:115
+msgid "Page has no H1"
+msgstr ""
+
+#: includes/class-lintora-checks.php:116
+msgid "This page uses a template that does not show the page title, and the Elementor content has no H1. Set the main heading's \"HTML Tag\" to H1."
+msgstr ""
+
+#: includes/class-lintora-checks.php:122
+msgid "No H1 in the Elementor content"
+msgstr ""
+
+#: includes/class-lintora-checks.php:123
+msgid "Your theme probably prints the page title as the H1, which is fine. Run the published page check to confirm the page has exactly one H1."
+msgstr ""
+
+#: includes/class-lintora-checks.php:129
+msgid "Embedded frame without a title"
+msgstr ""
+
+#: includes/class-lintora-checks.php:130
+msgid "Video, map and other embeds need a title that says what they contain, e.g. \"Map: our office in Dublin\". Add a title attribute under Advanced → Attributes or in the embed code."
+msgstr ""
+
+#: includes/class-lintora-checks.php:136
+msgid "Media plays sound automatically"
+msgstr ""
+
+#: includes/class-lintora-checks.php:137
+msgid "Video or audio that starts with sound interferes with screen readers. In the Video widget turn on \"Mute\" with \"Autoplay\", or turn autoplay off."
+msgstr ""
+
+#: includes/class-lintora-checks.php:143
+msgid "Carousel moves automatically"
+msgstr ""
+
+#: includes/class-lintora-checks.php:144
+msgid "Content that moves for more than 5 seconds needs a way to pause it that also works with a keyboard. Turn off autoplay or check that \"Pause on interaction\" is on and the carousel can be paused."
+msgstr ""
+
+#: includes/class-lintora-checks.php:150
+msgid "Positive tabindex"
+msgstr ""
+
+#: includes/class-lintora-checks.php:151
+msgid "A tabindex above 0 changes the keyboard order of the whole page and usually makes it confusing. Remove the tabindex attribute or use 0."
+msgstr ""
+
+#: includes/class-lintora-checks.php:157
+msgid "Duplicate ID used by labels or ARIA"
+msgstr ""
+
+#: includes/class-lintora-checks.php:158
+msgid "Several elements share an ID that a label or ARIA attribute points to, so the wrong element may be announced. Make the CSS ID under Advanced unique."
+msgstr ""
+
+#: includes/class-lintora-checks.php:164
+msgid "Form field without a label"
+msgstr ""
+
+#: includes/class-lintora-checks.php:165
+msgid "Placeholder text is not a label: it disappears while typing and is not reliably announced. Give the field a label (it can be visually hidden) or an aria-label."
+msgstr ""
+
+#: includes/class-lintora-checks.php:171
+msgid "Focusable element hidden from screen readers"
+msgstr ""
+
+#: includes/class-lintora-checks.php:172
+msgid "A link, button or field sits inside aria-hidden=\"true\". Keyboard users can reach it but screen readers announce nothing. Remove aria-hidden or take the element out of the tab order."
+msgstr ""
+
+#: includes/class-lintora-checks.php:178
+msgid "Data table without header cells"
+msgstr ""
+
+#: includes/class-lintora-checks.php:179
+msgid "Tables with data need header cells (th) so screen readers can say which column or row a value belongs to. Tables used only for layout should be replaced with containers."
+msgstr ""
+
+#: includes/class-lintora-checks.php:185
+msgid "Image without width and height"
+msgstr ""
+
+#: includes/class-lintora-checks.php:186
+msgid "Without width and height the browser cannot reserve space, so the layout jumps while the page loads (Cumulative Layout Shift, part of Core Web Vitals). Use images from the Media Library or add the size attributes."
+msgstr ""
+
+#: includes/class-lintora-checks.php:192
+msgid "Little text on the page"
+msgstr ""
+
+#: includes/class-lintora-checks.php:193
+msgid "Pages with very little text rarely rank well. This is only a hint: contact pages and landing pages can be short on purpose."
+msgstr ""
+
+#: includes/class-lintora-checks.php:199
+msgid "No internal links in the content"
+msgstr ""
+
+#: includes/class-lintora-checks.php:200
+msgid "Links to your other pages help visitors and search engines find related content. Menus in the header and footer are not counted here."
+msgstr ""
+
+#: includes/class-lintora-checks.php:206
+msgid "Published page has no title tag"
+msgstr ""
+
+#: includes/class-lintora-checks.php:207
+msgid "The page has no <title>. Check that your theme supports the title tag, or set an SEO title in your SEO plugin."
+msgstr ""
+
+#: includes/class-lintora-checks.php:213
+msgid "Title is very short or very long"
+msgstr ""
+
+#: includes/class-lintora-checks.php:214
+msgid "Search results usually show about 50–60 characters of the title. Very short titles waste the space; long ones get cut off."
+msgstr ""
+
+#: includes/class-lintora-checks.php:220
+msgid "No meta description"
+msgstr ""
+
+#: includes/class-lintora-checks.php:221
+msgid "Without a meta description search engines pick a random snippet. Write one in your SEO plugin (for example Serplio, Yoast SEO or Rank Math)."
+msgstr ""
+
+#: includes/class-lintora-checks.php:227
+msgid "Meta description is very short or very long"
+msgstr ""
+
+#: includes/class-lintora-checks.php:228
+msgid "Aim for roughly 70–160 characters so the snippet is useful and not cut off."
+msgstr ""
+
+#: includes/class-lintora-checks.php:234
+msgid "Page language not set"
+msgstr ""
+
+#: includes/class-lintora-checks.php:235
+msgid "The html element has no lang attribute, so screen readers may read the page with the wrong pronunciation. Most themes add it automatically; check your theme or header template."
+msgstr ""
+
+#: includes/class-lintora-checks.php:241
+msgid "Published page has no H1"
+msgstr ""
+
+#: includes/class-lintora-checks.php:242
+msgid "Neither the theme nor the Elementor content outputs an H1. Set the main heading of the page to H1."
+msgstr ""
+
+#: includes/class-lintora-checks.php:248
+msgid "Published page has more than one H1"
+msgstr ""
+
+#: includes/class-lintora-checks.php:249
+msgid "Often the theme prints the page title as H1 and the Elementor content adds another. Hide the theme title (Page Settings → Hide Title) or change one heading to H2."
+msgstr ""
+
+#: includes/class-lintora-checks.php:255
+msgid "Page is set to noindex"
+msgstr ""
+
+#: includes/class-lintora-checks.php:256
+msgid "Search engines are asked not to index this page. Fine for thank-you or private pages; a mistake for pages that should rank. Check Settings → Reading and your SEO plugin."
+msgstr ""
+
+#: includes/class-lintora-checks.php:262
+msgid "Canonical points to another URL"
+msgstr ""
+
+#: includes/class-lintora-checks.php:263
+msgid "The canonical tag tells search engines that another URL is the main version of this page. Make sure this is intended."
+msgstr ""
+
+#: includes/class-lintora-checks.php:269
+msgid "Zoom is disabled on mobile"
+msgstr ""
+
+#: includes/class-lintora-checks.php:270
+msgid "The viewport meta tag blocks pinch zoom (user-scalable=no or a low maximum-scale). Remove those values so people with low vision can zoom."
+msgstr ""
+
+#: includes/class-lintora-plugin.php:193
+msgid "Elementor is not active."
+msgstr ""
+
+#: includes/class-lintora-plugin.php:196
+msgid "This post is not built with Elementor."
+msgstr ""
+
+#. translators: %s: error message from Elementor.
+#: includes/class-lintora-plugin.php:205
+#, php-format
+msgid "Elementor could not render this page: %s"
+msgstr ""
+
+#: includes/class-lintora-plugin.php:210
+msgid "Elementor returned no content for this page (it may be empty or password protected)."
+msgstr ""
+
+#: includes/class-lintora-plugin.php:224
+msgid "Only published pages can be checked as visitors see them."
+msgstr ""
+
+#: includes/class-lintora-plugin.php:227
+msgid "The page is password protected."
+msgstr ""
+
+#: includes/class-lintora-plugin.php:231
+msgid "This post type has no public page."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-lintora-plugin.php:248
+#, php-format
+msgid "Your server could not load the page (loopback request failed): %s"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-lintora-plugin.php:253
+#, php-format
+msgid "The page returned HTTP status %d."
+msgstr ""
+
+#: includes/class-lintora-plugin.php:257
+msgid "The page returned an empty response."
+msgstr ""
+
+#. translators: %d: number of words.
+#: assets/js/checks.js:487
+#, js-format
+msgid "%d word"
+msgid_plural "%d words"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: widget name.
+#: assets/js/editor.js:224
+#, js-format
+msgid "Selected: %s"
+msgstr ""
+
+#: assets/js/editor.js:224
+msgid "Element highlighted in the preview."
+msgstr ""
+
+#: assets/js/editor.js:245
+#: assets/js/editor.js:252
+msgid "The page could not be loaded."
+msgstr ""
+
+#: assets/js/editor.js:288
+msgid "Show"
+msgstr ""
+
+#: assets/js/editor.js:289
+msgid "All"
+msgstr ""
+
+#: assets/js/editor.js:307
+msgid "Audit updated."
+msgstr ""
+
+#: assets/js/editor.js:308
+msgid "Check again"
+msgstr ""
+
+#: assets/js/editor.js:312
+#: assets/js/report.js:359
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: assets/js/editor.js:315
+msgid "Lintora SEO & accessibility audit"
+msgstr ""
+
+#: assets/js/editor.js:317
+msgid "SEO & accessibility audit"
+msgstr ""
+
+#: assets/js/editor.js:318
+msgid "Close audit panel"
+msgstr ""
+
+#: assets/js/editor.js:327
+msgid "Automated checks cannot find every problem. Colour contrast, keyboard use and meaning still need a manual check."
+msgstr ""
+
+#. translators: %s: WCAG success criteria numbers.
+#: assets/js/editor.js:371
+#, js-format
+msgid "WCAG %s"
+msgstr ""
+
+#. translators: 1: errors, 2: warnings, 3: notices.
+#: assets/js/editor.js:385
+#, js-format
+msgid "SEO & accessibility audit: %1$d errors, %2$d warnings, %3$d notices"
+msgstr ""
+
+#: assets/js/editor.js:392
+msgid "Waiting for the preview…"
+msgstr ""
+
+#: assets/js/editor.js:394
+#: assets/js/report.js:283
+msgid "No issues found by the automated checks."
+msgstr ""
+
+#: assets/js/editor.js:414
+msgid "Nothing in this category."
+msgstr ""
+
+#: assets/js/editor.js:425
+msgid "Published page"
+msgstr ""
+
+#: assets/js/editor.js:427
+msgid "Publish the page to check its title, meta description, language and H1 as visitors see them."
+msgstr ""
+
+#: assets/js/editor.js:430
+msgid "Checks the last published version with your theme, header and SEO plugin: title, meta description, language, number of H1, noindex and zoom."
+msgstr ""
+
+#: assets/js/editor.js:431
+msgid "Checking…"
+msgstr ""
+
+#: assets/js/editor.js:431
+msgid "Check published page"
+msgstr ""
+
+#: assets/js/editor.js:443
+msgid "No issues found on the published page."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: assets/js/report.js:60
+#, js-format
+msgid "Unexpected server response (HTTP %d)."
+msgstr ""
+
+#: assets/js/report.js:65
+msgid "Request failed."
+msgstr ""
+
+#. translators: 1: pages done, 2: total pages.
+#: assets/js/report.js:165
+#, js-format
+msgid "Audited %1$d of %2$d pages…"
+msgstr ""
+
+#. translators: %d: number of pages.
+#: assets/js/report.js:185
+#, js-format
+msgid "Stopped after %d pages."
+msgstr ""
+
+#. translators: %d: number of pages.
+#: assets/js/report.js:185
+#, js-format
+msgid "Done: %d page audited."
+msgid_plural "Done: %d pages audited."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: audited pages, 2: all pages.
+#: assets/js/report.js:207
+#, js-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+#: assets/js/report.js:207
+msgid "Pages audited"
+msgstr ""
+
+#: assets/js/report.js:211
+msgid "Pages without issues"
+msgstr ""
+
+#: assets/js/report.js:256
+msgid "What to fix first"
+msgstr ""
+
+#. translators: 1: number of occurrences, 2: number of pages.
+#: assets/js/report.js:268
+#, js-format
+msgid "%1$d× on %2$d page"
+msgid_plural "%1$d× on %2$d pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: error message.
+#: assets/js/report.js:280
+#, js-format
+msgid "Published page not checked: %s"
+msgstr ""
+
+#: assets/js/report.js:283
+msgid "Not audited yet."
+msgstr ""
+
+#: assets/js/report.js:293
+msgid "published page"
+msgstr ""
+
+#: assets/js/report.js:306
+msgid "Fix in Elementor"
+msgstr ""
+
+#: assets/js/report.js:306
+msgid "Open in Elementor"
+msgstr ""
+
+#: assets/js/report.js:340
+msgid "No pages built with Elementor were found."
+msgstr ""
+
+#: assets/js/report.js:344
+msgid "No pages match the filters."
+msgstr ""
+
+#: assets/js/report.js:364
+msgid "Auditing…"
+msgstr ""
+
+#: assets/js/report.js:366
+msgid "Failed"
+msgstr ""
+
+#: assets/js/report.js:369
+msgid "Page changed since"
+msgstr ""
+
+#: assets/js/report.js:385
+msgid "Audit again"
+msgstr ""
+
+#: assets/js/report.js:390
+msgid "Hide issues"
+msgstr ""
+
+#: assets/js/report.js:390
+msgid "Show issues"
+msgstr ""
