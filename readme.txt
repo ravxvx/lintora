@@ -4,7 +4,7 @@ Tags: elementor, accessibility, seo, wcag, alt text
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -116,10 +116,17 @@ Developers can change titles, help texts and severity with the `lintora_check_de
 
 == Changelog ==
 
+= 1.0.1 =
+* Fix: issues found in Elementor 4 atomic elements (e-heading, e-image, e-button…) in the site report are now linked to the element itself instead of its parent container, so "Fix in Elementor" selects the right element.
+* Tested with Elementor 4.4.3.
+
 = 1.0.0 =
 * First release: audit panel in the Elementor editor, site report, published page check, 33 checks, CSV export, Pages list column.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Better support for Elementor 4 atomic elements in the site report.
 
 = 1.0.0 =
 First release.

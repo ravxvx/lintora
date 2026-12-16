@@ -152,6 +152,16 @@
 		if ( holder && root && ! root.contains( holder ) ) {
 			holder = null;
 		}
+		// Elementor 4 atomic elements (e-heading, e-image…) carry only
+		// data-interaction-id on the published page, not data-id.
+		var atomic = el.closest ? el.closest( '[data-interaction-id]' ) : null;
+		if ( atomic && root && ! root.contains( atomic ) ) {
+			atomic = null;
+		}
+		if ( atomic && ( ! holder || holder.contains( atomic ) ) && atomic.getAttribute( 'data-interaction-id' ) !== ( holder && holder.getAttribute( 'data-id' ) ) ) {
+			var base = ( ( atomic.className && typeof atomic.className === 'string' ? atomic.className : '' ).match( /\b(e-[a-z0-9-]+)-base\b/ ) || [] )[ 1 ] || '';
+			return { id: atomic.getAttribute( 'data-interaction-id' ) || '', widget: base };
+		}
 		if ( ! holder ) {
 			return { id: '', widget: '' };
 		}

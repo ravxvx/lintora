@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Lintora – SEO & Accessibility Audit for Elementor
  * Description:       Finds SEO and accessibility problems in pages built with Elementor: heading structure, missing ALT text, links and buttons without a name, form labels, autoplay and more. Check a page live inside the Elementor editor and jump to the widget that needs fixing, or audit every Elementor page in one report.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            SmartSite.ie
  * Author URI:        https://smartsite.ie/
  * License:           GPL-2.0-or-later
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LINTORA_VERSION', '1.0.0' );
+define( 'LINTORA_VERSION', '1.0.1' );
 define( 'LINTORA_FILE', __FILE__ );
 define( 'LINTORA_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LINTORA_URL', plugin_dir_url( __FILE__ ) );
